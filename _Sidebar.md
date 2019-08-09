@@ -87,12 +87,6 @@
 - [`TPSFactroy`](Destroy.Standard#tpsfactroy)
 - [`TPSScene`](Destroy.Standard#tpsscene)
 
-## [Destroy.Windows](Destroy.Windows)
-
-- [`Windows`](Destroy.Windows#windows)
-- [`WindowsAPI`](Destroy.Windows#windowsapi)
-- [`WindowsEngine`](Destroy.Windows#windowsengine)
-
 ## [Destroy.Winform](Destroy.Winform)
 
 - [`EditorRuntime`](Destroy.Winform#editorruntime)
