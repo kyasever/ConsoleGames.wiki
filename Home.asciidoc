@@ -1,9 +1,8 @@
-欢迎来到Destroy Wiki页面
------
+# 欢迎来到Destroy Wiki页面
 
-特别感谢: [MarkdownGenerator](https://github.com/neuecc/MarkdownGenerator)  本wiki使用了这个工具将xml注释转换为md格式.
+特别感谢:   [MarkdownGenerator](https://github.com/neuecc/MarkdownGenerator)  
 
-命名空间:
+## 命名空间:
 ### Destroy:
 
 引擎核心,包含引擎核心功能。引擎核心功能是平台无关的,IO需要外部对接。
